@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TTT Logo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+      background-color: #fff;
+    }
+
+    .logo {
+      display: inline-block;
+    }
+
+    .diamond {
+      width: 100px;
+      height: 100px;
+      background-color: #1E73BE;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 48px;
+      font-weight: bold;
+      transform: rotate(45deg);
+      position: absolute;
+    }
+
+    .text {
+      transform: rotate(-45deg);
+    }
+
+    .diamond-container {
+      position: relative;
+      width: 300px;
+      height: 200px;
+      margin: 0 auto 30px;
+    }
+
+    .diamond:nth-child(1) {
+      top: 100px;
+      left: 0;
+    }
+
+    .diamond:nth-child(2) {
+      top: 0;
+      left: 100px;
+    }
+
+    .diamond:nth-child(3) {
+      top: 100px;
+      left: 200px;
+    }
+
+    .company-name {
+      color: #1E73BE;
+      font-size: 22px;
+      font-weight: bold;
+      margin-top: 220px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo">
+    <div class="diamond-container">
+      <div class="diamond"><div class="text">T</div></div>
+      <div class="diamond"><div class="text">T</div></div>
+      <div class="diamond"><div class="text">T</div></div>
+    </div>
+    <div class="company-name">Together Tours & Travels</div>
+  </div>
+
+</body>
+</html>
